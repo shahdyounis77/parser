@@ -1,0 +1,9 @@
+counter = 10;
+if (counter < 5) {
+    result = 1;
+} else {
+    result = counter * 2;
+}
+while (result > 0) {
+    result = result - 1;
+}
